@@ -1,16 +1,16 @@
-# winsitess
+# winsidess
 
 **Independent forks of System Informer and related projects. Not affiliated with winsiderss or Winsider Seminars & Solutions.**
 
 Windows internals and open-source tools from the Winsider ecosystem.
 
-[![Repositories](https://img.shields.io/badge/Repositories-004E8C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/winsitess?tab=repositories)
-[![Downloads](https://img.shields.io/badge/Downloads-5C2D91?style=for-the-badge&logo=github&logoColor=white)](https://github.com/winsitess/systeminformer/releases)
+[![Repositories](https://img.shields.io/badge/Repositories-004E8C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/winsidess?tab=repositories)
+[![Downloads](https://img.shields.io/badge/Downloads-5C2D91?style=for-the-badge&logo=github&logoColor=white)](https://github.com/winsidess/systeminformer/releases)
 [![Upstream](https://img.shields.io/badge/Upstream-107C10?style=for-the-badge&logo=github&logoColor=white)](https://github.com/winsiderss)
 
 ## About this fork
 
-This independent account maintains forks of [System Informer](https://github.com/winsitess/systeminformer), [phnt](https://github.com/winsitess/phnt), [si-builds](https://github.com/winsitess/si-builds), and [si-dyndata](https://github.com/winsitess/si-dyndata). Original development belongs to the upstream authors.
+This independent account maintains forks of [System Informer](https://github.com/winsidess/systeminformer), [phnt](https://github.com/winsidess/phnt), [si-builds](https://github.com/winsidess/si-builds), and [si-dyndata](https://github.com/winsidess/si-dyndata). Original development belongs to the upstream authors.
 
 The profile layout follows [winsiderss](https://github.com/winsiderss). The projects below are identified by their original names, with links to their respective repositories. VisualUEFI, SimpleVisor, SpecuCheck, and PoolViewer are upstream projects, not repositories maintained by this account.
 
@@ -19,11 +19,11 @@ The profile layout follows [winsiderss](https://github.com/winsiderss). The proj
 <table>
   <tr>
     <td align="center" valign="bottom" width="20%">
-      <a href="https://github.com/winsitess/systeminformer">
+      <a href="https://github.com/winsidess/systeminformer">
         <img src="https://windows-internals.com/wp-content/uploads/2024/10/Screenshot-2025-02-17-at-11.12.36.png" width="180" alt="System Informer process and system monitoring screenshot">
       </a>
       <br>
-      <a href="https://github.com/winsitess/systeminformer"><strong>System Informer</strong></a>
+      <a href="https://github.com/winsidess/systeminformer"><strong>System Informer</strong></a>
     </td>
     <td align="center" valign="bottom" width="20%">
       <a href="https://github.com/ionescu007/VisualUefi">
@@ -56,7 +56,7 @@ The profile layout follows [winsiderss](https://github.com/winsiderss). The proj
   </tr>
 </table>
 
-- **[System Informer](https://github.com/winsitess/systeminformer)**: independent fork of the Windows process and system inspection tool. [Original repository](https://github.com/winsiderss/systeminformer).
+- **[System Informer](https://github.com/winsidess/systeminformer)**: independent fork of the Windows process and system inspection tool. [Original repository](https://github.com/winsiderss/systeminformer).
 - **[VisualUEFI](https://github.com/ionescu007/VisualUefi)**: upstream tools and examples for UEFI development.
 - **[SimpleVisor](https://github.com/ionescu007/SimpleVisor)**: upstream Intel VT-x hypervisor project.
 - **[SpecuCheck](https://github.com/ionescu007/SpecuCheck)**: upstream utility for checking speculative execution mitigations.
