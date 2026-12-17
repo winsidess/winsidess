@@ -1,4 +1,4 @@
-# winsiterss
+# winsitess
 
 **Independent forks of System Informer and related projects. Not affiliated with winsiderss or Winsider Seminars & Solutions.**
 
