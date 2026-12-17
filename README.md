@@ -1,4 +1,4 @@
-<img src="./assets/avatar.png" align="right" width="100" alt="winsiterss fork mark" />
+<img src="./assets/avatar.jpg" align="right" width="100" alt="Winsider logo; independent fork profile" />
 
 # winsiterss
 
